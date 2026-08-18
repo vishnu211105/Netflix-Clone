@@ -1,0 +1,79 @@
+.movie-row {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px 0;
+    width: 100%;
+}
+
+.movie-row h2 {
+    font-size: 24px;
+    margin: 0 20px 8px;
+    color: #fff;
+}
+
+.movie-row-cards {
+    position: relative;
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    padding: 0 20px 12px;
+}
+
+.movie-row-cards::-webkit-scrollbar {
+    display: none;
+}
+
+.row-button {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 0 20px 8px;
+    margin-top: -4px;
+}
+
+.scroll-button {
+    background-color: darkred;
+    color: white;
+    border: 0px;
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    
+    font-size: 24px;
+    
+}
+
+@media (max-width: 1024px) {
+    .movie-row h2 {
+        font-size: 22px;
+        margin: 0 16px 8px;
+    }
+
+    .movie-row-cards,
+    .row-button {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .movie-row {
+        padding-top: 16px;
+    }
+
+    .movie-row h2 {
+        font-size: 20px;
+        margin: 0 14px 8px;
+    }
+
+    .movie-row-cards,
+    .row-button {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+}
